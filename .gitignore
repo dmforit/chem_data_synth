@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Candidate shards are staged only after atomic completion.
+/data/candidates_300k/**/*.tmp

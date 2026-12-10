@@ -1,0 +1,28 @@
+{
+  "status": "running",
+  "started_utc": "2026-12-10T22:25:39+00:00",
+  "hard_deadline_utc": "2026-12-11T04:25:39+00:00",
+  "checkpoint_utc": "2026-12-10T22:35:28+00:00",
+  "target_per_group_per_stratum": 50000,
+  "total": 0,
+  "groups": {
+    "penicillins": {
+      "near": 0,
+      "far": 0,
+      "iupac_verified": 0
+    },
+    "spice_actives": {
+      "near": 0,
+      "far": 0,
+      "iupac_verified": 0
+    },
+    "industrial_foamers": {
+      "near": 0,
+      "far": 0,
+      "iupac_verified": 0
+    }
+  },
+  "openai_api_limit_usd": 15,
+  "openai_api_spend_usd": 0,
+  "files": []
+}
