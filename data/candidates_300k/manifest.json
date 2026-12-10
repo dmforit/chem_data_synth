@@ -2,27 +2,313 @@
   "status": "running",
   "started_utc": "2026-12-10T22:25:39+00:00",
   "hard_deadline_utc": "2026-12-11T04:25:39+00:00",
-  "checkpoint_utc": "2026-12-10T22:35:28+00:00",
+  "checkpoint_utc": "2026-12-10T23:25:42+00:00",
   "target_per_group_per_stratum": 50000,
-  "total": 0,
+  "total": 114000,
   "groups": {
     "penicillins": {
-      "near": 0,
-      "far": 0,
-      "iupac_verified": 0
+      "near": 19000,
+      "far": 19000,
+      "iupac_verified": 37988
     },
     "spice_actives": {
-      "near": 0,
-      "far": 0,
-      "iupac_verified": 0
+      "near": 19000,
+      "far": 19000,
+      "iupac_verified": 37030
     },
     "industrial_foamers": {
-      "near": 0,
-      "far": 0,
-      "iupac_verified": 0
+      "near": 19000,
+      "far": 19000,
+      "iupac_verified": 37952
     }
   },
   "openai_api_limit_usd": 15,
   "openai_api_spend_usd": 0,
-  "files": []
+  "files": [
+    {
+      "file": "data/candidates_300k/penicillins/part-0001.csv.gz",
+      "rows": 2000,
+      "sha256": "868d660989797fe08833ddcb0eec2d07622aad4b2d256ca3b974691cbd1545db"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0002.csv.gz",
+      "rows": 2000,
+      "sha256": "aad16062e802067c60461d04bc3b4e74fea810066a627906cdc31418d30cc390"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0003.csv.gz",
+      "rows": 2000,
+      "sha256": "a8d890217c3c5d414629c16ab1a086148cd9d0ca450941afc136d84338802123"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0004.csv.gz",
+      "rows": 2000,
+      "sha256": "562d47e4d7443df02a1c61243a86a291503fdfd44d98a2fe54eaf056035b3ecc"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0005.csv.gz",
+      "rows": 2000,
+      "sha256": "d7bd4b51fbc8c00e991c2572321949244bb598f932aa2095f4c85ad11a953fa1"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0006.csv.gz",
+      "rows": 2000,
+      "sha256": "4928468963c35c7d19f5a650766ee58ecc0fa5777d6fb66c9f46016a753eaf2f"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0007.csv.gz",
+      "rows": 2000,
+      "sha256": "342f1c43fc1572fcd5e4165c15db9e90c1d1a5b67cea72a87b7f874d2dfdae87"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0008.csv.gz",
+      "rows": 2000,
+      "sha256": "e37767bb8425c76e5f709179cedd07738ba056990ccdc458bb883f4d76f5d49a"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0009.csv.gz",
+      "rows": 2000,
+      "sha256": "67637de272b8be85655939a22c115c4ba3c33c15149d53cc92c6e2151162b459"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0010.csv.gz",
+      "rows": 2000,
+      "sha256": "4b55831cf421962fdbca556dce48e2814fb05b704bb6e25b21aa424b75abc68f"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0011.csv.gz",
+      "rows": 2000,
+      "sha256": "f2b1f7d3121248d70127abbeaf59cae40bb8f5c89f24c2f718812dc622e1dcb5"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0012.csv.gz",
+      "rows": 2000,
+      "sha256": "dd55ecdd7b8d8584347cc1350b146ad59682b7bc625bf6f68a6e7438da3d37f6"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0013.csv.gz",
+      "rows": 2000,
+      "sha256": "454ca13669f302348576fe68fc09acbd6d1b831130f3051b94e2d6d67eb7d4dd"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0014.csv.gz",
+      "rows": 2000,
+      "sha256": "8ff8db375a497085fd556e9d445d2e6ae27af7a0624b953b838385d92e09d697"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0015.csv.gz",
+      "rows": 2000,
+      "sha256": "4b7c25e523b999e43c46635aa47c7d05d978b86b20fd9d62accc151f110f96d3"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0016.csv.gz",
+      "rows": 2000,
+      "sha256": "7fc97241e9777eef5e310b7a6f714e737ae561552e1f99bee5932081dcc900b7"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0017.csv.gz",
+      "rows": 2000,
+      "sha256": "d9a50906f975ed0dff28cedc8d15531e41bbcde5df15699667419b131c6a7d7b"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0018.csv.gz",
+      "rows": 2000,
+      "sha256": "a164b8f38f042bb0fca16132c972191b82f15d85bd192fc5e483496c4903f3e2"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0019.csv.gz",
+      "rows": 2000,
+      "sha256": "a67a40e916b0c3ddcf5bb32a216b7e906fe0bf058d9d530676d19d0eaafcf5b1"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0001.csv.gz",
+      "rows": 2000,
+      "sha256": "0b9627219972ff577a9f8be12ab388d9b4ddb4f4cefa9636c0331d8f210ec500"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0002.csv.gz",
+      "rows": 2000,
+      "sha256": "29d525eb648b3e5d556a9d21a20ebf9e509982304265e6656dda6495f1d4fb85"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0003.csv.gz",
+      "rows": 2000,
+      "sha256": "c8ae47fd87fcc4b16065ed8b528ba7c65576a23a6ce20d92db12baa96794f92f"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0004.csv.gz",
+      "rows": 2000,
+      "sha256": "8b5ec9b0dee82feff8df49da8ddd0ad50ebcad86d9f0a5944530128806f700e6"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0005.csv.gz",
+      "rows": 2000,
+      "sha256": "9d7eb252384fc79d7282497ae049cec1ebfa627f15aa2841107c4ebd9550c7ca"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0006.csv.gz",
+      "rows": 2000,
+      "sha256": "d8f6762fb0618b9286744eb8057ca57ecd9001d30f47ac805e5a8ff7de8f2024"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0007.csv.gz",
+      "rows": 2000,
+      "sha256": "a4c876b55567e4d32efc4c5bf96980f610dc317ca24f286bcc3984b0ea8ce5ad"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0008.csv.gz",
+      "rows": 2000,
+      "sha256": "288afa759e5e63855e2c189338e27915bb9df9ed49d1babf5b3da301bbf31dbd"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0009.csv.gz",
+      "rows": 2000,
+      "sha256": "72c59008ecfbb46094f589139f37de18691ed4b90ea884e8c6158cce85b45ff5"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0010.csv.gz",
+      "rows": 2000,
+      "sha256": "2ce6505708d9afe00c7143429913d762a2e43ae2fab92a5999f6a4792fa1e94c"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0011.csv.gz",
+      "rows": 2000,
+      "sha256": "b22deafc161bb83b581dd707d5c84fc89f4212af2661ad8a05eebbb31fc3c346"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0012.csv.gz",
+      "rows": 2000,
+      "sha256": "2128b31252a2bc710f10f08bf2e20a3f3bda44af586ee5d845ef81fb4651b532"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0013.csv.gz",
+      "rows": 2000,
+      "sha256": "5cbf590c1d57ce2d5f94406c9bfa5ddc89e9745cd05d369b173f062f23ac285c"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0014.csv.gz",
+      "rows": 2000,
+      "sha256": "6587b542639731c389605f8db84056ea80e3cdaa9790a6b5339875488d06b03d"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0015.csv.gz",
+      "rows": 2000,
+      "sha256": "c3217003c5e485ab4b0818c60cd3808e6a9009d33e16b523c437bb5e31fdad61"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0016.csv.gz",
+      "rows": 2000,
+      "sha256": "0c6b4ed9f95f101e6a29c4df8c642912ef47020c6247e353e0144d7d9c9975cf"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0017.csv.gz",
+      "rows": 2000,
+      "sha256": "be3cbb1f13d1e3127ea6f27572b8034d2841a482703969198e39ab8cd2d0dc26"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0018.csv.gz",
+      "rows": 2000,
+      "sha256": "4981a83c149bb2cb035b96b2fbf3ae2fd34fb815480954848b2bd7c0f31d0352"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0019.csv.gz",
+      "rows": 2000,
+      "sha256": "27c9da99dbb2137deda2fa0be7128a7ca38ee28d6907ad51eb02936f2790f3a3"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0001.csv.gz",
+      "rows": 2000,
+      "sha256": "2dbcf7f06999ddba04991d5d4f37da1a52b550d37875c5bd4e9df198dddba2dd"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0002.csv.gz",
+      "rows": 2000,
+      "sha256": "681b081a4147bd8c3b90a05675040f46819123de50a783775b6ba3eb4ed0bcbb"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0003.csv.gz",
+      "rows": 2000,
+      "sha256": "34e77e7d78c6f14d514f4c9fc8a8bc4d2ac953fda78d2f91bc689d5dce269db9"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0004.csv.gz",
+      "rows": 2000,
+      "sha256": "530cb157dc234a5789e7b79eb6efa249419e12228392db384fd28452492b37c3"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0005.csv.gz",
+      "rows": 2000,
+      "sha256": "b69f1e06c797f5692657969cea57d204e79cc60ab81823b21ba944012003d279"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0006.csv.gz",
+      "rows": 2000,
+      "sha256": "8c86bc6cb87f717dce6df347a05530c073ae4d2186cc946ffc76eb7d8ae49ce2"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0007.csv.gz",
+      "rows": 2000,
+      "sha256": "3ebe1120459fae3f4615fb122b2f43866eb6fc3bb8d891e0dcd688aea8f249b3"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0008.csv.gz",
+      "rows": 2000,
+      "sha256": "5e325e807831de26dedfe1fe82f8541883b92053eeb7ad071b975f375d09158c"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0009.csv.gz",
+      "rows": 2000,
+      "sha256": "1225635b0e0db00c07e5c0f79373ab0acb3ecb213759609ff1eaac8b5addf442"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0010.csv.gz",
+      "rows": 2000,
+      "sha256": "11ee1adf07dd01b4f264311624709576812685b4b3c329f58e2b16caeeaa3928"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0011.csv.gz",
+      "rows": 2000,
+      "sha256": "7890c812585c70ac142bf770547dba4e54d3df6649acec7b451eed7d6e72f74d"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0012.csv.gz",
+      "rows": 2000,
+      "sha256": "dc44ef245a3feca25840028399c68013e7cc3e8e9c07837681f6276c406208a1"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0013.csv.gz",
+      "rows": 2000,
+      "sha256": "4cca2731438bf5f55e2ae7ced07c17c19b069dbc1f7f11f7ddc435add3e9fc96"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0014.csv.gz",
+      "rows": 2000,
+      "sha256": "8d9e9a5ab3951fb5edde4816472fa03c0370d1e41af7d322b1e39d0ad93f3cdd"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0015.csv.gz",
+      "rows": 2000,
+      "sha256": "30187855855ea28a2bf4a9d35d227506464179f386668813293ab51e14b2baa6"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0016.csv.gz",
+      "rows": 2000,
+      "sha256": "63afe8ed1d4542045a70a874b7477524a3c4775cf47b43c053eaf94b5642075e"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0017.csv.gz",
+      "rows": 2000,
+      "sha256": "6df2fc436a0c43aa6050794c38bcdb36c662ee099ec7e493b21c78f6ba3c37d3"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0018.csv.gz",
+      "rows": 2000,
+      "sha256": "966728d3a2e10ad1575492b3424d3db7c588ffd0be4c92f6e63816ea9c22b3a9"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0019.csv.gz",
+      "rows": 2000,
+      "sha256": "54d28fc8672c7b39289025700780bc9340c72261097257bcdd08c37affb5c210"
+    }
+  ]
 }
