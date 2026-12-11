@@ -1,6 +1,6 @@
 # Генерация уникалных SMILES
 
-Генерация и проверка SMILES для трёх типов молекул. 
+Генерация и проверка SMILES для трёх типов молекул. Идея подхода взята из "https://developers.openai.com/cookbook/examples/evaluation/building_resilient_prompts_using_an_evaluation_flywheel"
 
 ## Ответы на вопросы
 
