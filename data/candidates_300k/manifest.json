@@ -1,25 +1,25 @@
 {
-  "status": "running",
+  "status": "target_reached",
   "started_utc": "2026-12-10T22:25:39+00:00",
   "hard_deadline_utc": "2026-12-11T04:25:39+00:00",
-  "checkpoint_utc": "2026-12-11T00:25:44+00:00",
+  "checkpoint_utc": "2026-12-11T01:06:11+00:00",
   "target_per_group_per_stratum": 50000,
-  "total": 228000,
+  "total": 300000,
   "groups": {
     "penicillins": {
-      "near": 38000,
-      "far": 38000,
-      "iupac_verified": 75971
+      "near": 50000,
+      "far": 50000,
+      "iupac_verified": 99962
     },
     "spice_actives": {
-      "near": 38000,
-      "far": 38000,
-      "iupac_verified": 74060
+      "near": 50000,
+      "far": 50000,
+      "iupac_verified": 97425
     },
     "industrial_foamers": {
-      "near": 38000,
-      "far": 38000,
-      "iupac_verified": 75917
+      "near": 50000,
+      "far": 50000,
+      "iupac_verified": 99885
     }
   },
   "openai_api_limit_usd": 15,
@@ -216,6 +216,66 @@
       "sha256": "179d912503d4c13128f60be88d880ef00c486b28df379bb612df1e9ba8ec55b7"
     },
     {
+      "file": "data/candidates_300k/penicillins/part-0039.csv.gz",
+      "rows": 2000,
+      "sha256": "e04a7b7085635010ebd38f50ef7bf63d7e888ff710dae15359c14b41439f1847"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0040.csv.gz",
+      "rows": 2000,
+      "sha256": "c10ae5fc9d5f1e6e5d47fa7a8abf992c7ef6a20a5545a844d630d5f80d4a64a7"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0041.csv.gz",
+      "rows": 2000,
+      "sha256": "4baa9d22899ff135796db85f3681d13d615d51eb39691061f061a070275b3e56"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0042.csv.gz",
+      "rows": 2000,
+      "sha256": "ae0b997cc362d2f2e6ac0151bad2da4c1b13c06985e46dd94955f5e9c68d310f"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0043.csv.gz",
+      "rows": 2000,
+      "sha256": "5dea5cad1c0f2b4a67adc352e5d20226e0a7425fa1fe8917a85026cfc5fb0a2c"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0044.csv.gz",
+      "rows": 2000,
+      "sha256": "9cd2a66d49427e19384d27a2a3135badefd4743fd7b14d2aff1d91d6991e38c4"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0045.csv.gz",
+      "rows": 2000,
+      "sha256": "d3145ea2df7c253ea8adcab0fbbbd122ca3e37144c60e863c810fb8e4d214831"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0046.csv.gz",
+      "rows": 2000,
+      "sha256": "81ca1ccf3698646651ff6d07bdbec42e779329e91274deb34626233cf26165db"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0047.csv.gz",
+      "rows": 2000,
+      "sha256": "e3178b3de7fa49212ac3d9daef17e6936f5762a1d489cf7fce2f0e0a671d1996"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0048.csv.gz",
+      "rows": 2000,
+      "sha256": "4b686e4c2869ac8d33cccef647d62dd65373237fe7f9edfae5429f6a4189a9e6"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0049.csv.gz",
+      "rows": 2000,
+      "sha256": "feedac8e429cfa386fa0565520fbc1598e36e7c1b6e651748879e13a51825689"
+    },
+    {
+      "file": "data/candidates_300k/penicillins/part-0050.csv.gz",
+      "rows": 2000,
+      "sha256": "fc6e0dfff14c600020ac245f60c1ee2a8bbb7812298dd97aa5860885bc848035"
+    },
+    {
       "file": "data/candidates_300k/spice_actives/part-0001.csv.gz",
       "rows": 2000,
       "sha256": "0b9627219972ff577a9f8be12ab388d9b4ddb4f4cefa9636c0331d8f210ec500"
@@ -406,6 +466,66 @@
       "sha256": "3f7364caaae41c6af7d3fc003d2ec23f69d24060bbb120c4f12651826a054a2a"
     },
     {
+      "file": "data/candidates_300k/spice_actives/part-0039.csv.gz",
+      "rows": 2000,
+      "sha256": "f6845e5198949f641eb9be3360d53e3bb01e7f7b5d97558b282dcaa52c82fd10"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0040.csv.gz",
+      "rows": 2000,
+      "sha256": "931468409e5d8a0fbf656da342aaf693f0f52b46698c4efd4ba8e500c03f2252"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0041.csv.gz",
+      "rows": 2000,
+      "sha256": "e885646d5c2e56a648521f82781eae4ae429e8bb8af15fc8ff4e4f94571ab903"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0042.csv.gz",
+      "rows": 2000,
+      "sha256": "990f5cfd8aa29c47d0317539b60788c3e2684c27e16df69b7f0162485f445e01"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0043.csv.gz",
+      "rows": 2000,
+      "sha256": "830770cc7c0490398750fec46fb117dfa55fc65711a1256b11add72f76506a91"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0044.csv.gz",
+      "rows": 2000,
+      "sha256": "af457a0cadc30b0b5d2be647b2c023be9f9bf46b01631c12f993b1c7bebbdcc3"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0045.csv.gz",
+      "rows": 2000,
+      "sha256": "47b9d03fa0d55cfe15a876a4f99d919f1b3b49b3a933f5eca13d92e13d189441"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0046.csv.gz",
+      "rows": 2000,
+      "sha256": "d09af2c8257129422668bb70f665b00d2798aee4de042865362082b2e47114ec"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0047.csv.gz",
+      "rows": 2000,
+      "sha256": "21f34329b3243b9d1a4ff89c1524e492c6fa84e66b7222f6e23ca00b7d0f88d2"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0048.csv.gz",
+      "rows": 2000,
+      "sha256": "b8717c1e48344506f845305b3cb8cea5db288b57549be6b6ce5cdc4a933f8ba7"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0049.csv.gz",
+      "rows": 2000,
+      "sha256": "b944cbe0baac5b78508ecfae0b70f8c214495e4dc10c4fab48e8d9520e2e95e1"
+    },
+    {
+      "file": "data/candidates_300k/spice_actives/part-0050.csv.gz",
+      "rows": 2000,
+      "sha256": "7dca4375299ea0744812236844b343dfa28a83f8a7e10f3326d2c1d7188bc984"
+    },
+    {
       "file": "data/candidates_300k/industrial_foamers/part-0001.csv.gz",
       "rows": 2000,
       "sha256": "2dbcf7f06999ddba04991d5d4f37da1a52b550d37875c5bd4e9df198dddba2dd"
@@ -594,6 +714,131 @@
       "file": "data/candidates_300k/industrial_foamers/part-0038.csv.gz",
       "rows": 2000,
       "sha256": "1fb6f01cc4cb9f259892ca8c707c2d99a90e05c9221e0c8c62f3e84bf2b4c2c3"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0039.csv.gz",
+      "rows": 2000,
+      "sha256": "a906bb9719db63fc9af3d3064370134c7dd0190c5c4ce999faead99815bb3c10"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0040.csv.gz",
+      "rows": 2000,
+      "sha256": "dce7c5ffa475ee31fb702aeb990e2835da990c6b6e8a2900240fd4ba11ff168b"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0041.csv.gz",
+      "rows": 2000,
+      "sha256": "63b49e7e77ea4f3173ce2bd1638db42e9335ea8e950f47d3ff27ea02a3f675ca"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0042.csv.gz",
+      "rows": 2000,
+      "sha256": "3ed9250985bd35252f1976d019c279643ec2ddcacd733703ca3a25e9f3859092"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0043.csv.gz",
+      "rows": 2000,
+      "sha256": "6ce7c456967d38c620d54d205117704d03cafbf64fe7e4279b174b60f2ad3a8c"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0044.csv.gz",
+      "rows": 2000,
+      "sha256": "9ea3e604d410f0be1c9c13341a417e7c3ff0d2d60eb5c6a12ec518e3ecdd7859"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0045.csv.gz",
+      "rows": 2000,
+      "sha256": "fdb057ab04e7e1a0eea5b229dae2a0ec8a1cf077f2d43391f51216910d2a175d"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0046.csv.gz",
+      "rows": 2000,
+      "sha256": "43f9dec5c48aeb5b947fc0bb89a991b8421931c5937fe3bd9af3dfeeffb93b89"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0047.csv.gz",
+      "rows": 2000,
+      "sha256": "ab913df52eb2a19e4eed4899371762decf72666082197ef7584c4bb6c5fdf1c2"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0048.csv.gz",
+      "rows": 2000,
+      "sha256": "e2933d0e66df3873f0aea74c82adb377f52e0aef13eb380b913e6396fcb31310"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0049.csv.gz",
+      "rows": 2000,
+      "sha256": "6e321be19aa60ee1498dccef1532b5010880f07c5f68b0b1c8df72006f4e65cc"
+    },
+    {
+      "file": "data/candidates_300k/industrial_foamers/part-0050.csv.gz",
+      "rows": 2000,
+      "sha256": "dfef409b16c059272fb372725a6f6564818095f057a6fec9fbaa5ee89e386d99"
     }
-  ]
+  ],
+  "generation": {
+    "status": "target_reached",
+    "openai_api_spend_usd": 0,
+    "groups": {
+      "penicillins": {
+        "near": 50000,
+        "far": 50000,
+        "counters_this_execution": {
+          "near": {
+            "examined": 79936,
+            "similarity_rejected": 27504,
+            "duplicate": 2428,
+            "pubchem_hit": 4
+          },
+          "far": {
+            "examined": 126307,
+            "reference_similarity_rejected": 24200,
+            "far_pair_rejected": 44370,
+            "duplicate": 7737
+          }
+        }
+      },
+      "spice_actives": {
+        "near": 50000,
+        "far": 50000,
+        "counters_this_execution": {
+          "near": {
+            "examined": 168143,
+            "similarity_rejected": 94918,
+            "invalid_or_outside_group": 21559,
+            "duplicate": 1665,
+            "pubchem_hit": 1
+          },
+          "far": {
+            "examined": 72181,
+            "reference_similarity_rejected": 912,
+            "duplicate": 9777,
+            "pubchem_hit": 123,
+            "far_pair_rejected": 11367,
+            "chembl_hit": 2
+          }
+        }
+      },
+      "industrial_foamers": {
+        "near": 50000,
+        "far": 50000,
+        "counters_this_execution": {
+          "near": {
+            "examined": 103717,
+            "similarity_rejected": 53329,
+            "duplicate": 386,
+            "pubchem_hit": 2
+          },
+          "far": {
+            "examined": 92014,
+            "reference_similarity_rejected": 9179,
+            "duplicate": 914,
+            "far_pair_rejected": 31883,
+            "pubchem_hit": 37,
+            "chembl_hit": 1
+          }
+        }
+      }
+    }
+  }
 }
