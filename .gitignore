@@ -224,3 +224,4 @@ __marimo__/
 
 # Candidate shards are staged only after atomic completion.
 /data/candidates_300k/**/*.tmp
+/data/*/*/*.zip.tmp
